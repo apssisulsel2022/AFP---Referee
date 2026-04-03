@@ -1,0 +1,40 @@
+project_id = "xfscfjwapwnkiinkgbjg"
+
+[functions.delete-user]
+verify_jwt = false
+
+[functions.create-user]
+verify_jwt = false
+
+[functions.reset-user-password]
+verify_jwt = false
+
+[functions.admin-reports]
+verify_jwt = false
+
+[functions.seed-database]
+verify_jwt = false
+
+[functions.export-database]
+verify_jwt = false
+
+[functions.import-database]
+verify_jwt = false
+
+[functions.send-event-notification]
+verify_jwt = false
+
+[functions.update-user-email]
+verify_jwt = false
+
+[functions.test-email-config]
+verify_jwt = false
+
+[functions.auto-complete-events]
+verify_jwt = false
+
+[functions.send-assignment-notification]
+verify_jwt = false
+
+[functions.send-event-reminders]
+verify_jwt = false
